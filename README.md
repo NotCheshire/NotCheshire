@@ -13,6 +13,7 @@
 ```yaml
 ◈ user      : NotCheshire (Aka Cheshire)
 ◈ role      : Bug Bounty Hunter & Purple Team Enthusiast
+◈ contact   : gabriel.infosec@proton.me
 ◈ education : Computer Science '31
 ◈ mindset   : Superposition of offense and defense.
 ◈ status    : "Only the grin remains when the bug is patched."
