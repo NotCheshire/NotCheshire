@@ -8,7 +8,7 @@
 ╚═══════════════════════════════════════════════════════════╝
 ```
 
-### `gabssec@127.0.0.1:~$ ./whoami.sh`
+### `notcheshire@127.0.0.1:~$ ./whoami.sh`
 
 ```yaml
 ◈ user      : NotCheshire (Aka Cheshire)
