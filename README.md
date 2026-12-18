@@ -31,7 +31,7 @@
 
 ### `notcheshire@127.0.0.1:~$ tail -n 3 /var/log/activity.log`
 
-* `⟡ [OK]` **Pinned:** Check out my [`bug-bounty-writeups`](https://github.com) for sanitized vulnerability reports.
+* `⟡ [OK]` **Pinned:** Check out my [`bug-bounty-writeups`](https://github.com/NotCheshire/bug-bounty-writeups) for sanitized vulnerability reports.
 * `⟡ [INFO]` Packet route: `0.0.0.0` ➔ `127.0.0.1` *(there's no place like home).*
 * `⟡ [DONE]` Always hunting, learning, and securing the perimeter.
 
